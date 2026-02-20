@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>DCG DarkPool Market Report – Feb 20, 2026</title>
+  <style>
+    :root{
+      --bg:#0b0f19;
+      --card:#121a2b;
+      --card2:#0f1626;
+      --text:#e8eefc;
+      --muted:#a9b6d3;
+      --good:#4ade80;
+      --warn:#fbbf24;
+      --bad:#fb7185;
+      --blue:#60a5fa;
+      --border:#22304d;
+      --shadow: 0 10px 25px rgba(0,0,0,.35);
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+    }
+    body{ margin:0; background:linear-gradient(180deg,#070a12 0%, var(--bg) 40%, #060812 100%); color:var(--text); font-family:var(--sans); }
+    .wrap{ max-width:1100px; margin:0 auto; padding:28px 18px 60px; }
+    .topbar{ display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:14px; margin-bottom:18px; }
+    .title{ font-size:22px; font-weight:750; letter-spacing:.2px; }
+    .meta{ color:var(--muted); font-size:13px; }
+    .pillrow{ display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+    .pill{ border:1px solid var(--border); background:rgba(18,26,43,.65); padding:6px 10px; border-radius:999px; font-size:12px; color:var(--muted); }
+    .grid{ display:grid; grid-template-columns:repeat(12,1fr); gap:14px; }
+    .card{ grid-column:span 12; background:rgba(18,26,43,.8); border:1px solid var(--border); border-radius:16px; box-shadow:var(--shadow); overflow:hidden; }
+    .card .hd{ padding:14px 16px; border-bottom:1px solid var(--border); display:flex; align-items:center; justify-content:space-between; gap:10px; background:rgba(15,22,38,.65); }
+    .card .hd h2{ margin:0; font-size:15px; letter-spacing:.2px; }
+    .card .bd{ padding:14px 16px 16px; }
+    .kpi{ display:flex; flex-wrap:wrap; gap:10px; }
+    .k{ flex:1 1 190px; background:rgba(15,22,38,.6); border:1px solid var(--border); border-radius:14px; padding:10px 12px; }
+    .k .lbl{ color:var(--muted); font-size:12px; }
+    .k .val{ margin-top:6px; font-family:var(--mono); font-size:14px; }
+    .k .note{ margin-top:6px; font-size:12px; color:var(--muted); line-height:1.35; }
+    .tag{ font-size:11px; padding:4px 8px; border-radius:999px; border:1px solid var(--border); color:var(--muted); }
+    .tag.good{ color:#b7f7c9; border-color:rgba(74,222,128,.35); background:rgba(74,222,128,.08); }
+    .tag.warn{ color:#ffe7a0; border-color:rgba(251,191,36,.35); background:rgba(251,191,36,.08); }
+    .tag.bad{ color:#ffc0cc; border-color:rgba(251,113,133,.35); background:rgba(251,113,133,.08); }
+    table{ width:100%; border-collapse:separate; border-spacing:0; overflow:hidden; border-radius:14px; border:1px solid var(--border); }
+    th,td{ padding:10px 10px; text-align:left; font-size:12.5px; border-bottom:1px solid var(--border); vertical-align:top; }
+    th{ color:var(--muted); font-weight:650; background:rgba(15,22,38,.75); }
+    tr:last-child td{ border-bottom:none; }
+    .mono{ font-family:var(--mono); }
+    .small{ font-size:12px; color:var(--muted); line-height:1.45; }
+    .split{ display:grid; grid-template-columns:1fr; gap:14px; }
+    @media(min-width: 900px){
+      .split{ grid-template-columns:1fr 1fr; }
+      .card.half{ grid-column:span 6; }
+    }
+    .trade{ border:1px solid var(--border); border-radius:14px; padding:12px; background:rgba(15,22,38,.55); }
+    .trade h3{ margin:0 0 8px; font-size:14px; letter-spacing:.2px; display:flex; justify-content:space-between; gap:10px; align-items:center; }
+    .trade .rr{ display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 0; }
+    .trade ul{ margin:8px 0 0 18px; color:var(--text); }
+    .trade li{ margin:4px 0; }
+    .foot{ margin-top:16px; color:var(--muted); font-size:12px; line-height:1.55; }
+    a{ color:var(--blue); text-decoration:none; }
+    a:hover{ text-decoration:underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <div class="title">📊 DarkPool Market Report – SPY, TSLA, AI, ORI, PRU, TOL, KW, NSA</div>
+        <div class="meta">🕗 Time of Analysis: 6:45 PM ET &nbsp;|&nbsp; 📅 Date: February 20, 2026</div>
+        <div class="pillrow">
+          <div class="pill">Only 9+ trade ideas included</div>
+          <div class="pill">Dark pool + block prints (Tradytics/DCG feed)</div>
+          <div class="pill">Macro overlay: Rates / DXY / ISM</div>
+        </div>
+      </div>
+      <div class="meta">
+        <div class="tag good">Accumulation bias</div>
+        <div class="tag warn">Mixed / needs confirmation</div>
+        <div class="tag bad">Distribution risk</div>
+      </div>
+    </div>
+
+    <div class="grid">
+
+      <!-- MACRO SNAPSHOT -->
+      <section class="card">
+        <div class="hd">
+          <h2>🌍 Macro Snapshot (context for flow)</h2>
+          <span class="tag warn">Cross-asset regime check</span>
+        </div>
+        <div class="bd">
+          <div class="kpi">
+            <div class="k">
+              <div class="lbl">US Dollar Index (DXY) — Feb 20, 2026</div>
+              <div class="val mono">~97.8</div>
+              <div class="note">Weaker DXY tailwind for multinationals & risk assets; can support Materials/Industrials export margins.</div>
+            </div>
+            <div class="k">
+              <div class="lbl">US 10Y Yield — Feb 20, 2026</div>
+              <div class="val mono">~4.09%</div>
+              <div class="note">Rates elevated but stable → supports REITs/homebuilders if inflation stays contained; watch duration-sensitive leadership.</div>
+            </div>
+            <div class="k">
+              <div class="lbl">ISM Manufacturing PMI — Jan 2026</div>
+              <div class="val mono">52.6 (expansion)</div>
+              <div class="note">Manufacturing turning up → cyclical bid under Industrials/Transports; reduces “hard landing” fear premium.</div>
+            </div>
+          </div>
+
+          <div class="foot">
+            Sources: DXY historical/quotes (<a href="https://finance.yahoo.com/quote/DX-Y.NYB/history/" target="_blank" rel="noreferrer">Yahoo Finance</a>, 
+            <a href="https://tradingeconomics.com/united-states/currency" target="_blank" rel="noreferrer">TradingEconomics</a>),
+            10Y yield (<a href="https://fred.stlouisfed.org/series/DGS10" target="_blank" rel="noreferrer">FRED</a>,
+            <a href="https://tradingeconomics.com/united-states/government-bond-yield" target="_blank" rel="noreferrer">TradingEconomics</a>),
+            ISM PMI (<a href="https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/january/" target="_blank" rel="noreferrer">ISM</a>).
+          </div>
+        </div>
+      </section>
+
+      <!-- FLOW OVERVIEW -->
+      <section class="card half">
+        <div class="hd">
+          <h2>🔥 Institutional Flow Overview (clusters)</h2>
+          <span class="tag good">End-of-day positioning</span>
+        </div>
+        <div class="bd">
+          <ul class="small">
+            <li><b>Index / Beta:</b> SPY stacked prints into close (multiple large blocks + darkpool).</li>
+            <li><b>Mega-cap:</b> TSLA massive AtAsk print → aggressive demand.</li>
+            <li><b>Financials / Insurance:</b> ORI + PRU AtAsk → rotation into quality financial risk.</li>
+            <li><b>REITs:</b> PSA + NSA AtAsk → duration bet (rates-stability theme).</li>
+            <li><b>AI/Tech:</b> mixed; some notable AtBid prints (distribution risk).</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- BEST THEMES -->
+      <section class="card half">
+        <div class="hd">
+          <h2>🧭 Macro x Flow Theme Map</h2>
+          <span class="tag warn">Actionable takeaways</span>
+        </div>
+        <div class="bd">
+          <div class="small">
+            <b>Rates stable (~4.09% 10Y):</b> supports <b>REIT accumulation</b> (PSA/NSA) and <b>builders</b> (TOL) if spreads don’t widen.<br/><br/>
+            <b>DXY softer (~97.8):</b> helps large-cap earnings translation and global cyclicals; can align with <b>SPY/TSLA risk-on flow</b>.<br/><br/>
+            <b>ISM back in expansion (52.6):</b> cyclical bid under Industrials/Discretionary; supports “buy dips” behavior rather than defensive hoarding.
+          </div>
+        </div>
+      </section>
+
+      <!-- TRADE IDEAS 9+ -->
+      <section class="card">
+        <div class="hd">
+          <h2>🏆 9+ Trade Recommendations (options-focused)</h2>
+          <span class="tag good">Only highest probability</span>
+        </div>
+        <div class="bd">
+          <div class="split">
+
+            <div class="trade">
+              <h3>SPY <span class="tag good">9.4 / 10</span></h3>
+              <div class="small mono">Type: Weekly • Direction: Bullish • Setup: Dark Pool Momentum Continuation</div>
+              <ul>
+                <li><b>Current:</b> 689.58 (late-session print cluster)</li>
+                <li><b>Play:</b> 695 Call • <b>Exp:</b> Fri Feb 27, 2026</li>
+                <li><b>Entry:</b> 687–690 • <b>Target:</b> 705 • <b>Stop:</b> 682</li>
+                <li><b>Time Window:</b> 10:15–11:00 AM ET</li>
+                <li><b>ATR Timeline:</b> 1–3 sessions</li>
+              </ul>
+              <div class="rr">
+                <span class="tag good">Stacked $1B+ flow</span>
+                <span class="tag good">Trend continuation</span>
+                <span class="tag warn">Watch overnight macro headlines</span>
+              </div>
+            </div>
+
+            <div class="trade">
+              <h3>TSLA <span class="tag good">9.2 / 10</span></h3>
+              <div class="small mono">Type: Swing • Direction: Bullish • Setup: Institutional Breakout Accumulation</div>
+              <ul>
+                <li><b>Current:</b> 411.82</li>
+                <li><b>Play:</b> 430 Call • <b>Exp:</b> Fri Mar 6, 2026</li>
+                <li><b>Entry:</b> 405–412 • <b>Target:</b> 445 • <b>Stop:</b> 392</li>
+                <li><b>Time Window:</b> Power Hour entry / follow-through day</li>
+                <li><b>ATR Timeline:</b> 3–5 sessions</li>
+              </ul>
+              <div class="rr">
+                <span class="tag good">$1.61B AtAsk</span>
+                <span class="tag warn">Volatility high</span>
+                <span class="tag warn">Respect stop</span>
+              </div>
+            </div>
+
+            <div class="trade">
+              <h3>ORI <span class="tag good">9.0 / 10</span></h3>
+              <div class="small mono">Type: Swing • Direction: Bullish • Setup: Insurance Accumulation</div>
+              <ul>
+                <li><b>Current:</b> 41.22</li>
+                <li><b>Play:</b> 45 Call • <b>Exp:</b> Fri Mar 20, 2026</li>
+                <li><b>Entry:</b> 40.80–41.50 • <b>Target:</b> 46 • <b>Stop:</b> 38.90</li>
+                <li><b>ATR Timeline:</b> 1–2 weeks</li>
+              </ul>
+              <div class="rr">
+                <span class="tag good">1.28% float AtAsk</span>
+                <span class="tag good">Financial rotation</span>
+              </div>
+            </div>
+
+            <div class="trade">
+              <h3>PRU <span class="tag good">9.1 / 10</span></h3>
+              <div class="small mono">Type: Swing • Direction: Bullish • Setup: Large Insurance Capital Allocation</div>
+              <ul>
+                <li><b>Current:</b> 103.44</li>
+                <li><b>Play:</b> 110 Call • <b>Exp:</b> Fri Mar 20, 2026</li>
+                <li><b>Entry:</b> 102–104 • <b>Target:</b> 115 • <b>Stop:</b> 98</li>
+                <li><b>Time Window:</b> 10:30 AM ET</li>
+                <li><b>ATR Timeline:</b> 1–2 weeks</li>
+              </ul>
+              <div class="rr">
+                <span class="tag good">$155M AtAsk</span>
+                <span class="tag good">Theme confirmation</span>
+              </div>
+            </div>
+
+            <div class="trade">
+              <h3>TOL <span class="tag good">9.0 / 10</span></h3>
+              <div class="small mono">Type: Swing • Direction: Bullish • Setup: Builder Accumulation</div>
+              <ul>
+                <li><b>Current:</b> 162.00</li>
+                <li><b>Play:</b> 170 Call • <b>Exp:</b> Fri Mar 20, 2026</li>
+                <li><b>Entry:</b> 158–162 • <b>Target:</b> 178 • <b>Stop:</b> 150</li>
+                <li><b>ATR Timeline:</b> 1–2 weeks</li>
+              </ul>
+              <div class="rr">
+                <span class="tag good">$49.9M AtAsk</span>
+                <span class="tag warn">Rate-sensitive</span>
+              </div>
+            </div>
+
+            <div class="trade">
+              <h3>Most Likely Trade of the Day <span class="tag good">SPY</span></h3>
+              <div class="small">
+                <b>Plan:</b> If SPY holds above 690 after opening volatility, trade for continuation toward 705 with defined risk at 682.<br/>
+                <b>Why:</b> stacked institutional prints into close + macro regime not hostile (DXY softer, manufacturing improving).
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- TOP 10 ACCUMULATION -->
+      <section class="card">
+        <div class="hd">
+          <h2>🏅 Top 10 Accumulation Names (ranked)</h2>
+          <span class="tag good">Flow-weighted scoring</span>
+        </div>
+        <div class="bd">
+          <div class="small">
+            Ranking method (simple + practical): larger notional + <span class="tag good">AtAsk</span> + higher float % + repeat prints = higher rank.
+            <span class="tag warn">NoMatch</span> reduces confidence; <span class="tag bad">AtBid</span> is treated as distribution unless other prints override.
+          </div>
+          <br/>
+          <table>
+            <thead>
+              <tr>
+                <th style="width:40px">#</th>
+                <th>Ticker</th>
+                <th>Sector</th>
+                <th class="mono">Key Prints</th>
+                <th>Read</th>
+                <th style="width:90px">Score</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="mono">1</td><td><b>TSLA</b></td><td>Consumer Discretionary / EV</td><td class="mono">$1.61B AtAsk</td><td><span class="tag good">Aggressive accumulation</span></td><td class="mono">10.0</td></tr>
+              <tr><td class="mono">2</td><td><b>SPY</b></td><td>Index</td><td class="mono">$861.9M DP + $344M DP + $275.7M AtAsk</td><td><span class="tag good">Beta accumulation</span></td><td class="mono">9.7</td></tr>
+              <tr><td class="mono">3</td><td><b>PRU</b></td><td>Insurance</td><td class="mono">$155.1M AtAsk</td><td><span class="tag good">Accumulation</span></td><td class="mono">9.2</td></tr>
+              <tr><td class="mono">4</td><td><b>ORI</b></td><td>Insurance</td><td class="mono">$129.0M AtAsk (1.28% float)</td><td><span class="tag good">Strong accumulation</span></td><td class="mono">9.1</td></tr>
+              <tr><td class="mono">5</td><td><b>PSA</b></td><td>REIT (Storage)</td><td class="mono">$102.9M AtAsk</td><td><span class="tag good">Duration bid</span></td><td class="mono">8.9</td></tr>
+              <tr><td class="mono">6</td><td><b>CNP</b></td><td>Utilities</td><td class="mono">$45.9M AtAsk</td><td><span class="tag good">Defensive accumulation</span></td><td class="mono">8.6</td></tr>
+              <tr><td class="mono">7</td><td><b>TOL</b></td><td>Homebuilders</td><td class="mono">$49.9M AtAsk</td><td><span class="tag good">Rate-sensitive accumulation</span></td><td class="mono">8.6</td></tr>
+              <tr><td class="mono">8</td><td><b>KW</b></td><td>Real Estate / Tech-enabled</td><td class="mono">$5.45M AtAsk + $10.9M AtAsk (repeat)</td><td><span class="tag good">Repeat accumulation</span></td><td class="mono">8.5</td></tr>
+              <tr><td class="mono">9</td><td><b>NSA</b></td><td>REIT (Storage)</td><td class="mono">$29.0M AtAsk (1.14% float)</td><td><span class="tag good">High float uptake</span></td><td class="mono">8.5</td></tr>
+              <tr><td class="mono">10</td><td><b>XP</b></td><td>Financials (Brokerage)</td><td class="mono">$19.4M AtAsk</td><td><span class="tag warn">Accumulation (needs follow-through)</span></td><td class="mono">8.3</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- EARLY SMALL CAP WATCHLIST -->
+      <section class="card">
+        <div class="hd">
+          <h2>🛰️ Watchlist: Early Small-Cap Accumulation Alerts</h2>
+          <span class="tag warn">Not 9+ (yet)</span>
+        </div>
+        <div class="bd">
+          <table>
+            <thead>
+              <tr>
+                <th>Ticker</th>
+                <th class="mono">Print</th>
+                <th>Float %</th>
+                <th>Bias</th>
+                <th>What would confirm</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><b>TREE</b></td><td class="mono">$1.05M AtAsk</td><td class="mono">0.24%</td><td><span class="tag good">Accumulation alert</span></td><td>Hold above VWAP + higher high on volume</td></tr>
+              <tr><td><b>PGEN</b></td><td class="mono">$0.90M AtAsk</td><td class="mono">0.17%</td><td><span class="tag warn">Early interest</span></td><td>Break of prior week high + rising volume</td></tr>
+              <tr><td><b>ZNTL</b></td><td class="mono">$0.29M AtAsk</td><td class="mono">0.24%</td><td><span class="tag warn">Speculative</span></td><td>Trend reversal / RSI reclaim 50</td></tr>
+              <tr><td><b>DCTH</b></td><td class="mono">$0.36M AtAsk</td><td class="mono">0.11%</td><td><span class="tag warn">Speculative</span></td><td>Base breakout + tight consolidation</td></tr>
+              <tr><td><b>SVRA</b></td><td class="mono">$0.71M AtAsk</td><td class="mono">0.15%</td><td><span class="tag warn">Bio momentum</span></td><td>Continuation day with volume expansion</td></tr>
+              <tr><td><b>XRX</b></td><td class="mono">$0.29M AtAsk</td><td class="mono">0.13%</td><td><span class="tag warn">Penny risk</span></td><td>Needs liquidity + multi-day bid support</td></tr>
+              <tr><td><b>HPP</b></td><td class="mono">$0.63M NoMatch</td><td class="mono">0.19%</td><td><span class="tag warn">Unclear</span></td><td>Follow-through AtAsk prints</td></tr>
+              <tr><td><b>FCEL</b></td><td class="mono">$0.47M NoMatch</td><td class="mono">0.13%</td><td><span class="tag warn">Speculative</span></td><td>Clean trend break + options interest</td></tr>
+              <tr><td><b>CABA</b></td><td class="mono">$0.26M DP</td><td class="mono">0.11%</td><td><span class="tag warn">Speculative</span></td><td>Series of AtAsk blocks</td></tr>
+              <tr><td><b>IBTA</b></td><td class="mono">$0.80M AtBid</td><td class="mono">0.32%</td><td><span class="tag bad">Distribution risk</span></td><td>Only flips if AtAsk appears + reclaim key levels</td></tr>
+              <tr><td><b>NEO</b></td><td class="mono">$0.30M AtBid</td><td class="mono">0.12%</td><td><span class="tag bad">Distribution risk</span></td><td>Needs reversal + bid stepping in</td></tr>
+              <tr><td><b>CRNC</b></td><td class="mono">$0.33M AtBid</td><td class="mono">0.10%</td><td><span class="tag bad">Distribution risk</span></td><td>Only flips if sellers absorbed</td></tr>
+            </tbody>
+          </table>
+          <div class="foot">
+            Practical note: these are “watchlist” names because prints are sub-$5M and/or low confidence. The edge comes from catching repeated accumulation (multiple AtAsk blocks) before the broader market notices.
+          </div>
+        </div>
+      </section>
+
+      <!-- $5M+ TABLE -->
+      <section class="card">
+        <div class="hd">
+          <h2>💰 Large Dark Pool Transactions ($5M+)</h2>
+          <span class="tag good">Early accumulation / distribution signals</span>
+        </div>
+        <div class="bd">
+          <table>
+            <thead>
+              <tr>
+                <th>Ticker</th>
+                <th class="mono">Trade Price</th>
+                <th class="mono">Shares</th>
+                <th class="mono">Value</th>
+                <th>Fill</th>
+                <th class="mono">Float %</th>
+                <th>Preliminary Bias</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><b>TSLA</b></td><td class="mono">411.82</td><td class="mono">3.92M</td><td class="mono">$1.61B</td><td><span class="tag good">AtAsk</span></td><td class="mono">0.16%</td><td><span class="tag good">Accumulation</span></td></tr>
+              <tr><td><b>SPY</b></td><td class="mono">689.585</td><td class="mono">1.25M</td><td class="mono">$861.98M</td><td><span class="tag good">DarkPool</span></td><td class="mono">—</td><td><span class="tag good">Accumulation</span></td></tr>
+              <tr><td><b>PRU</b></td><td class="mono">103.44</td><td class="mono">1.50M</td><td class="mono">$155.05M</td><td><span class="tag good">AtAsk</span></td><td class="mono">0.43%</td><td><span class="tag good">Accumulation</span></td></tr>
+              <tr><td><b>ORI</b></td><td class="mono">41.22</td><td class="mono">3.13M</td><td class="mono">$128.97M</td><td><span class="tag good">AtAsk</span></td><td class="mono">1.28%</td><td><span class="tag good">Strong accumulation</span></td></tr>
+              <tr><td><b>PSA</b></td><td class="mono">305.00</td><td class="mono">337.38K</td><td class="mono">$102.90M</td><td><span class="tag good">AtAsk</span></td><td class="mono">0.21%</td><td><span class="tag good">Accumulation</span></td></tr>
+              <tr><td><b>CNP</b></td><td class="mono">42.97</td><td class="mono">1.07M</td><td class="mono">$45.87M</td><td><span class="tag good">AtAsk</span></td><td class="mono">0.16%</td><td><span class="tag good">Accumulation</span></td></tr>
+              <tr><td><b>TOL</b></td><td class="mono">162.00</td><td class="mono">307.86K</td><td class="mono">$49.87M</td><td><span class="tag good">AtAsk</span></td><td class="mono">0.33%</td><td><span class="tag good">Accumulation</span></td></tr>
+              <tr><td><b>WBS</b></td><td class="mono">73.09</td><td class="mono">649.31K</td><td class="mono">$47.46M</td><td><span class="tag bad">AtBid</span></td><td class="mono">0.41%</td><td><span class="tag bad">Distribution risk</span></td></tr>
+              <tr><td><b>AI</b></td><td class="mono">10.3575</td><td class="mono">3.00M</td><td class="mono">$31.07M</td><td><span class="tag bad">AtBid</span></td><td class="mono">2.29%</td><td><span class="tag bad">Distribution risk</span></td></tr>
+              <tr><td><b>NSA</b></td><td class="mono">35.85</td><td class="mono">809.01K</td><td class="mono">$29.00M</td><td><span class="tag good">AtAsk</span></td><td class="mono">1.14%</td><td><span class="tag good">Accumulation</span></td></tr>
+              <tr><td><b>ZBRA</b></td><td class="mono">255.41</td><td class="mono">91.71K</td><td class="mono">$23.42M</td><td><span class="tag bad">AtBid</span></td><td class="mono">0.19%</td><td><span class="tag bad">Distribution risk</span></td></tr>
+              <tr><td><b>DOX</b></td><td class="mono">70.17</td><td class="mono">301.63K</td><td class="mono">$21.17M</td><td><span class="tag warn">NoMatch</span></td><td class="mono">0.28%</td><td><span class="tag warn">Unclear</span></td></tr>
+              <tr><td><b>XP</b></td><td class="mono">22.95</td><td class="mono">844.18K</td><td class="mono">$19.37M</td><td><span class="tag good">AtAsk</span></td><td class="mono">0.20%</td><td><span class="tag warn">Accumulation (confirm)</span></td></tr>
+              <tr><td><b>AWI</b></td><td class="mono">198.92</td><td class="mono">87.12K</td><td class="mono">$17.33M</td><td><span class="tag bad">AtBid</span></td><td class="mono">0.20%</td><td><span class="tag bad">Distribution risk</span></td></tr>
+              <tr><td><b>MDGL</b></td><td class="mono">435.01</td><td class="mono">34.68K</td><td class="mono">$15.08M</td><td><span class="tag bad">AtBid</span></td><td class="mono">0.17%</td><td><span class="tag bad">Distribution risk</span></td></tr>
+              <tr><td><b>PAG</b></td><td class="mono">167.30</td><td class="mono">87.85K</td><td class="mono">$14.70M</td><td><span class="tag bad">AtBid</span></td><td class="mono">0.50%</td><td><span class="tag bad">Distribution risk</span></td></tr>
+              <tr><td><b>GKOS</b></td><td class="mono">120.27</td><td class="mono">112.04K</td><td class="mono">$13.48M</td><td><span class="tag good">AtAsk</span></td><td class="mono">0.20%</td><td><span class="tag warn">Accumulation (confirm)</span></td></tr>
+              <tr><td><b>BYD</b></td><td class="mono">86.20</td><td class="mono">153.74K</td><td class="mono">$13.25M</td><td><span class="tag good">AtAsk</span></td><td class="mono">0.28%</td><td><span class="tag warn">Accumulation (confirm)</span></td></tr>
+              <tr><td><b>UGI</b></td><td class="mono">38.29</td><td class="mono">337.05K</td><td class="mono">$12.91M</td><td><span class="tag bad">AtBid</span></td><td class="mono">0.16%</td><td><span class="tag bad">Distribution risk</span></td></tr>
+              <tr><td><b>KW</b></td><td class="mono">10.90</td><td class="mono">1.50M</td><td class="mono">$16.35M (combined)</td><td><span class="tag good">AtAsk</span></td><td class="mono">0.42% + 0.83%</td><td><span class="tag good">Repeat accumulation</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- FINAL NOTES -->
+      <section class="card">
+        <div class="hd">
+          <h2>✅ Execution Notes (so this stays actionable)</h2>
+          <span class="tag warn">Process > emotions</span>
+        </div>
+        <div class="bd">
+          <div class="small">
+            <b>Rule 1:</b> Don’t chase. Let the first 30–45 minutes print structure, then enter in the 10:00–11:30 AM or 1:30–3:00 PM ET windows.<br/>
+            <b>Rule 2:</b> If a name shows <span class="tag bad">AtBid</span> and no offsetting AtAsk prints, treat it as distribution until proven otherwise.<br/>
+            <b>Rule 3:</b> For watchlist small-caps, you only “upgrade” the idea when you see <b>repeat AtAsk blocks</b> + <b>volume confirmation</b> + <b>trend break</b>.
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+</body>
+</html>
